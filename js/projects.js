@@ -406,10 +406,7 @@ document.addEventListener("DOMContentLoaded", () => {
                     </div>
                 </div>
 
-                <div class="project-demo-disclaimer">
-                    <span>ⓘ</span>
-                    هذا مشروع نموذجي توضيحي لأغراض العرض والتعلم، وليس مشروعًا حقيقيًا منسوبًا إلى فريق فعلي.
-                </div>
+                
 
             </div>
         `;
