@@ -1,0 +1,12 @@
+/* NEXUS — shared styling for the three new content-ready pages */
+.nexus-extra-page { min-height: 65vh; padding: 86px 0 110px; }
+.extra-hero { text-align: center; }
+.extra-hero .section-label { display: inline-block; margin-bottom: 18px; color: var(--primary, #8b7cff); letter-spacing: 3px; font-family: Orbitron, sans-serif; font-size: 12px; }
+.extra-hero h1 { max-width: 900px; margin: 0 auto 20px; color: var(--text, #fff); font-size: clamp(34px, 6vw, 66px); line-height: 1.25; font-weight: 900; }
+.extra-hero > p { max-width: 720px; margin: 0 auto; color: var(--text-muted, #a8a8bd); font-size: 17px; line-height: 1.9; }
+.extra-content-placeholder { max-width: 850px; margin: 65px auto 0; padding: 55px 32px; border: 1px solid rgba(139,124,255,.25); border-radius: 24px; background: linear-gradient(145deg, rgba(139,124,255,.10), rgba(255,255,255,.025)); box-shadow: 0 20px 70px rgba(0,0,0,.18); }
+.extra-content-placeholder .placeholder-icon { display: inline-grid; place-items: center; width: 58px; height: 58px; margin-bottom: 18px; border-radius: 18px; color: var(--primary, #8b7cff); background: rgba(139,124,255,.13); font-size: 28px; }
+.extra-content-placeholder h2 { margin: 0 0 12px; color: var(--text, #fff); font-size: 25px; }
+.extra-content-placeholder p { max-width: 650px; margin: 0 auto; color: var(--text-muted, #a8a8bd); line-height: 1.9; }
+.extra-content-placeholder .placeholder-hint { display: inline-block; margin-top: 25px; color: var(--primary, #8b7cff); font: 11px Orbitron, sans-serif; letter-spacing: 2px; }
+@media (max-width: 650px) { .nexus-extra-page { padding: 55px 0 75px; } .extra-content-placeholder { margin-top: 42px; padding: 38px 20px; } .extra-hero > p { font-size: 15px; } }
