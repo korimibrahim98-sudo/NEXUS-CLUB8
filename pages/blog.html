@@ -1,0 +1,191 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="NEXUS Blog - مقالات تكنولوجية ونصائح للحياة الجامعية وتطوير المهارات.">
+  <title>NEXUS | Blog</title>
+
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css?v=13">
+  <link rel="stylesheet" href="../css/blog-page.css">
+
+  <script src="../js/auth.js?v=11" defer></script>
+  <script src="../js/navigation.js" defer></script>
+  <script src="../js/blog.js" defer></script>
+</head>
+
+<body class="nexus-blog-page">
+
+  <header class="blog-header">
+    <a class="blog-logo" href="../index.html">NEXUS<span>.</span></a>
+
+    <nav class="blog-nav">
+            <a href="../index.html">الرئيسية</a>
+            <a href="about.html">عن النادي</a>
+            <a href="departments.html">الأقسام</a>
+            <a href="events.html">الفعاليات</a>
+            <a href="projects.html">المشروعات</a>
+            <a href="members.html">الأعضاء</a>
+            <a href="quest.html">تحدي النادي</a>
+            <a href="gallery.html">معرض الصور</a>
+            <a href="academy.html">أكاديمية NEXUS</a>
+            <a href="blog.html" class="active">مدونة NEXUS</a>
+        </nav>
+
+    <a class="blog-back-link" href="../index.html">العودة للموقع ↗</a>
+  </header>
+
+  <main>
+    <section class="blog-hero">
+      <div class="blog-hero-content">
+        <span class="blog-eyebrow">NEXUS KNOWLEDGE HUB</span>
+        <h1>أفكار تلهمك، <span>ومعرفة تطوّرك.</span></h1>
+        <p>
+          مساحتك لاكتشاف عالم التكنولوجيا، وتطوير مهاراتك،
+          والاستفادة من رحلتك الجامعية خطوة بخطوة.
+        </p>
+
+        <a href="#articles" class="blog-hero-button">اكتشف المقالات <span>↓</span></a>
+      </div>
+
+      <div class="blog-hero-visual">
+        <div class="blog-orbit orbit-one"></div>
+        <div class="blog-orbit orbit-two"></div>
+        <div class="blog-hero-icon">✦</div>
+        <span class="floating-code code-one">&lt;Learn /&gt;</span>
+        <span class="floating-code code-two">010101</span>
+        <span class="floating-code code-three">IDEAS + TECH</span>
+      </div>
+    </section>
+
+    <section class="blog-highlights">
+      <div>
+        <span class="highlight-number">01</span>
+        <h3>اعرف أكتر</h3>
+        <p>مقالات تكنولوجية تبسّط المفاهيم الجديدة.</p>
+      </div>
+      <div>
+        <span class="highlight-number">02</span>
+        <h3>طوّر نفسك</h3>
+        <p>نصائح عملية لمهاراتك ودراستك الجامعية.</p>
+      </div>
+      <div>
+        <span class="highlight-number">03</span>
+        <h3>نظّم وقتك</h3>
+        <p>أفكار تساعدك توازن بين الدراسة وحياتك.</p>
+      </div>
+    </section>
+
+    <section class="blog-section" id="articles">
+      <div class="blog-section-heading">
+        <div>
+          <span class="blog-eyebrow">EXPLORE & LEARN</span>
+          <h2>اكتشف <span>المقالات</span></h2>
+          <p>اختار الموضوع اللي يهمك وابدأ رحلة التعلّم.</p>
+        </div>
+        <span class="articles-count" id="articlesCount">12 مقال</span>
+      </div>
+
+      <div class="blog-tools">
+        <div class="blog-search">
+          <span>⌕</span>
+          <input type="search" id="blogSearch" placeholder="ابحث عن مقال أو موضوع...">
+        </div>
+
+        <div class="blog-filters" id="blogFilters">
+          <button class="filter-btn active" data-category="all">كل المقالات</button>
+          <button class="filter-btn" data-category="technology">تكنولوجيا</button>
+          <button class="filter-btn" data-category="university">الحياة الجامعية</button>
+          <button class="filter-btn" data-category="time">إدارة الوقت</button>
+          <button class="filter-btn" data-category="career">تطوير الذات</button>
+        </div>
+      </div>
+
+      <div class="featured-article" id="featuredArticle">
+        <div class="featured-image featured-art">
+          <span class="featured-art-icon">⌘</span>
+          <span class="featured-art-label">NEXUS INSIGHT</span>
+        </div>
+        <div class="featured-content">
+          <span class="article-category">مقال مميز · تكنولوجيا</span>
+          <h3>كيف تبدأ رحلتك في عالم التكنولوجيا من الصفر؟</h3>
+          <p>
+            التكنولوجيا عالم واسع، والبداية الصحيحة مش إنك تتعلم كل حاجة مرة واحدة،
+            لكن إنك تختار طريق واضح وتتعلم خطوة بخطوة.
+          </p>
+          <button class="read-featured" id="readFeatured">اقرأ المقال كاملاً ←</button>
+        </div>
+      </div>
+
+      <div class="blog-grid" id="blogGrid"></div>
+
+      <div class="blog-empty" id="blogEmpty" hidden>
+        <span>⌕</span>
+        <h3>ملقيناش مقالات مطابقة</h3>
+        <p>جرّب كلمة بحث تانية أو اختار تصنيف مختلف.</p>
+      </div>
+    </section>
+
+    <section class="blog-tip-banner">
+      <div class="tip-banner-icon">✦</div>
+      <div>
+        <span class="blog-eyebrow">A NOTE TO EVERY STUDENT</span>
+        <h2>مش لازم تكون خبير من أول يوم.</h2>
+        <p>كل مهارة كبيرة بدأت بخطوة صغيرة. استمر في التعلّم، واحتفل بتقدمك.</p>
+      </div>
+      <a href="academy.html">ابدأ التعلّم ↗</a>
+    </section>
+
+    <section class="blog-resources">
+      <div>
+        <span class="blog-eyebrow">KEEP EXPLORING</span>
+        <h2>مصادر تساعدك <span>تتقدم</span></h2>
+        <p>روابط تعليمية مفيدة تقدر ترجع لها في أي وقت.</p>
+      </div>
+
+      <div class="resource-links">
+        <a href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
+          <span>MDN Web Docs</span><small>مرجع لتطوير الويب</small><b>↗</b>
+        </a>
+        <a href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+          <span>freeCodeCamp</span><small>تعلّم البرمجة بالتطبيق</small><b>↗</b>
+        </a>
+        <a href="https://www.khanacademy.org/" target="_blank" rel="noopener noreferrer">
+          <span>Khan Academy</span><small>مواد تعليمية متنوعة</small><b>↗</b>
+        </a>
+        <a href="https://www.arduino.cc/en/Guide" target="_blank" rel="noopener noreferrer">
+          <span>Arduino Guide</span><small>دليل للمشاريع الإلكترونية</small><b>↗</b>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="blog-footer">
+    <a class="blog-logo" href="../index.html">NEXUS<span>.</span></a>
+    <p>المعرفة بداية كل فكرة عظيمة.</p>
+    <span>© 2026 NEXUS University Club — Demo Project</span>
+  </footer>
+
+  <div class="article-modal" id="articleModal" aria-hidden="true">
+    <div class="article-modal-backdrop" id="modalBackdrop"></div>
+
+    <article class="article-modal-panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" id="closeArticle" aria-label="إغلاق">×</button>
+      <div class="modal-article-meta" id="modalMeta"></div>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-intro" id="modalIntro"></p>
+      <div class="modal-article-body" id="modalBody"></div>
+      <div class="modal-article-footer">
+        <span>NEXUS BLOG</span>
+        <button id="modalDone">العودة للمقالات ↑</button>
+      </div>
+    </article>
+  </div>
+
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>

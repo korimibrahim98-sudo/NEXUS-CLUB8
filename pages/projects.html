@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Keep the existing NEXUS demo login system -->
+    <script>
+    (function () {
+        document.documentElement.style.visibility = 'hidden';
+
+        var hasSession = false;
+        try {
+            hasSession = Boolean(sessionStorage.getItem('nexus_demo_session_v1'));
+        } catch (error) {}
+
+        if (!hasSession) {
+            var next = location.pathname + location.search + location.hash;
+            location.replace('login.html?next=' + encodeURIComponent(next));
+            return;
+        }
+
+        document.documentElement.style.visibility = 'visible';
+    })();
+    </script>
+
+    <title>المشروعات | NEXUS University Club</title>
+    <meta name="description" content="اكتشف نماذج المشروعات التقنية والإبداعية في NEXUS، من Robotics إلى Software وArtificial Intelligence.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css?v=13">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css?v=13">
+    <link rel="stylesheet" href="../css/projects-page.css">
+
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/animations.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js?v=11" defer></script>
+    <script src="../js/projects.js?v=12" defer></script>
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">NEXUS<span>.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Open menu" aria-expanded="false"
+                    aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن النادي</a></li>
+                    <li><a href="departments.html">الأقسام</a></li>
+                    <li><a href="events.html">الفعاليات</a></li>
+                    <li><a href="projects.html" class="active">المشروعات</a></li>
+                    <li><a href="members.html">الأعضاء</a></li>
+                    <li><a href="quest.html">تحدي النادي</a></li>
+                    <li><a href="gallery.html">معرض الصور</a></li>
+                    <li><a href="academy.html">أكاديمية NEXUS</a></li>
+                    <li><a href="blog.html">مدونة NEXUS</a></li>
+                    <li class="auth-login-item"><a href="login.html">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+
+            <a href="join.html" class="nav-join">
+                انضم إلينا <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+    <main class="projects-page">
+
+        <!-- Projects Hero -->
+        <section class="projects-hero">
+            <div class="container projects-hero-grid">
+
+                <div class="projects-hero-content">
+                    <span class="projects-eyebrow">
+                        <span class="projects-eyebrow-dot"></span>
+                        NEXUS PROJECT SHOWCASE
+                    </span>
+
+                    <h1>
+                        من الفكرة إلى
+                        <span>ابتكار يغيّر المستقبل.</span>
+                    </h1>
+
+                    <p>
+                        هنا تتحول الأفكار إلى تجارب ومشروعات تقنية.
+                        استكشف نماذج تجمع بين البرمجة والهندسة والذكاء الاصطناعي،
+                        وتعرّف على الفكرة وراء كل مشروع وكيف يمكن تنفيذه.
+                    </p>
+
+                    <div class="projects-hero-actions">
+                        <a href="#projects-showcase" class="projects-btn projects-btn-primary">
+                            استكشف المشروعات <span>↓</span>
+                        </a>
+
+                        <a href="#project-categories" class="projects-btn projects-btn-outline">
+                            التصنيفات
+                        </a>
+                    </div>
+
+                    <div class="projects-hero-note">
+                        <span>✦</span>
+                        كل مشروع يبدأ بسؤال، وكل تجربة تقرّبنا من حل جديد.
+                    </div>
+                </div>
+
+                <div class="projects-hero-visual">
+                    <div class="project-orbit project-orbit-one"></div>
+                    <div class="project-orbit project-orbit-two"></div>
+                    <div class="project-orbit project-orbit-three"></div>
+
+                    <div class="projects-visual-core">
+                        <span>N</span>
+                        <small>INNOVATION LAB</small>
+                    </div>
+
+                    <div class="project-float-card project-float-top">
+                        <span>⚙</span>
+                        <div>
+                            <strong>Robotics</strong>
+                            <small>Build the future</small>
+                        </div>
+                    </div>
+
+                    <div class="project-float-card project-float-bottom">
+                        <span>⌘</span>
+                        <div>
+                            <strong>Software</strong>
+                            <small>Code your ideas</small>
+                        </div>
+                    </div>
+
+                    <div class="project-float-card project-float-side">
+                        <span>✧</span>
+                        <div>
+                            <strong>Artificial Intelligence</strong>
+                            <small>Think beyond limits</small>
+                        </div>
+                    </div>
+
+                    <span class="project-particle particle-one"></span>
+                    <span class="project-particle particle-two"></span>
+                    <span class="project-particle particle-three"></span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Intro Stats -->
+        <section class="projects-stats-section">
+            <div class="container projects-stats">
+
+                <div class="project-stat">
+                    <span class="project-stat-icon">◈</span>
+                    <div>
+                        <strong>06</strong>
+                        <span>نماذج مشروعات</span>
+                    </div>
+                </div>
+
+                <div class="project-stat">
+                    <span class="project-stat-icon">⚙</span>
+                    <div>
+                        <strong>04</strong>
+                        <span>مجالات تقنية</span>
+                    </div>
+                </div>
+
+                <div class="project-stat">
+                    <span class="project-stat-icon">⌘</span>
+                    <div>
+                        <strong>Creative</strong>
+                        <span>أفكار وحلول مبتكرة</span>
+                    </div>
+                </div>
+
+                <div class="project-stat">
+                    <span class="project-stat-icon">◎</span>
+                    <div>
+                        <strong>Learn & Build</strong>
+                        <span>التعلم بالتطبيق</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Categories -->
+        <section class="project-categories-section" id="project-categories">
+            <div class="container">
+
+                <div class="projects-section-heading">
+                    <div>
+                        <span class="projects-section-label">EXPLORE BY FIELD</span>
+                        <h2>اكتشف مجالات <span>الابتكار</span></h2>
+                        <p>اختار المجال اللي يهمك واستكشف المشروعات المرتبطة بيه.</p>
+                    </div>
+                </div>
+
+                <div class="project-category-list">
+                    <button class="project-category-btn active" data-filter="all" type="button">
+                        <span>✦</span> كل المشروعات
+                    </button>
+
+                    <button class="project-category-btn" data-filter="robotics" type="button">
+                        <span>🤖</span> Robotics
+                    </button>
+
+                    <button class="project-category-btn" data-filter="software" type="button">
+                        <span>💻</span> Software
+                    </button>
+
+                    <button class="project-category-btn" data-filter="ai" type="button">
+                        <span>🧠</span> Artificial Intelligence
+                    </button>
+
+                    <button class="project-category-btn" data-filter="iot" type="button">
+                        <span>🌐</span> IoT & Hardware
+                    </button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Projects Showcase -->
+        <section class="projects-showcase-section" id="projects-showcase">
+            <div class="container">
+
+                <div class="projects-section-heading projects-showcase-heading">
+                    <div>
+                        <span class="projects-section-label">THE PROJECT GALLERY</span>
+                        <h2>مشروعات تستحق <span>الاكتشاف</span></h2>
+                        <p>شاهد الفكرة، اقرأ التفاصيل، وشغّل الفيديو من داخل الموقع.</p>
+                    </div>
+
+                    <div class="projects-count">
+                        <strong id="projectsCount">06</strong>
+                        <span>PROJECTS</span>
+                    </div>
+                </div>
+
+                <!-- Search -->
+                <div class="projects-toolbar">
+                    <div class="projects-search-box">
+                        <span>⌕</span>
+                        <input type="search" id="projectSearch"
+                               placeholder="ابحث عن مشروع أو Technology..."
+                               aria-label="ابحث عن مشروع">
+                    </div>
+
+                    <span class="projects-demo-label">
+                        <span></span>
+                        نماذج توضيحية للعرض
+                    </span>
+                </div>
+
+                <!-- Cards are generated by projects.js -->
+                <div class="projects-grid" id="projectsGrid"></div>
+
+                <div class="projects-empty" id="projectsEmpty" hidden>
+                    <span>⌕</span>
+                    <h3>مفيش مشروعات مطابقة</h3>
+                    <p>جرّب كلمة بحث مختلفة أو اختار تصنيف تاني.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Project Process -->
+        <section class="project-process-section">
+            <div class="container">
+
+                <div class="projects-section-heading centered-heading">
+                    <div>
+                        <span class="projects-section-label">HOW IDEAS BECOME PROJECTS</span>
+                        <h2>رحلة تحويل الفكرة إلى <span>مشروع</span></h2>
+                        <p>كل مشروع بيمر بمراحل أساسية قبل ما يتحول إلى تجربة قابلة للاستخدام.</p>
+                    </div>
+                </div>
+
+                <div class="project-process-grid">
+
+                    <article class="process-card">
+                        <span class="process-number">01</span>
+                        <div class="process-icon">💡</div>
+                        <h3>الفكرة</h3>
+                        <p>تحديد المشكلة أو الاحتياج واختيار فكرة مناسبة لتقديم حل.</p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="process-number">02</span>
+                        <div class="process-icon">⌘</div>
+                        <h3>التخطيط</h3>
+                        <p>تقسيم المشروع إلى مهام واختيار الأدوات والتقنيات المناسبة.</p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="process-number">03</span>
+                        <div class="process-icon">⚙</div>
+                        <h3>التنفيذ</h3>
+                        <p>بناء النموذج الأولي وكتابة الكود وتجميع المكونات المطلوبة.</p>
+                    </article>
+
+                    <article class="process-card">
+                        <span class="process-number">04</span>
+                        <div class="process-icon">🚀</div>
+                        <h3>التجربة والتطوير</h3>
+                        <p>اختبار النتائج ومعالجة الأخطاء وتحسين أداء المشروع.</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Call To Action -->
+        <section class="projects-cta-section">
+            <div class="container">
+                <div class="projects-cta">
+                    <div class="projects-cta-decoration">N</div>
+
+                    <span class="projects-section-label">YOUR IDEA MATTERS</span>
+
+                    <h2>عندك فكرة مشروع؟</h2>
+
+                    <p>
+                        ابدأ من فكرة بسيطة، اتعلم الأدوات المناسبة،
+                        واشتغل على تحويلها إلى تجربة حقيقية.
+                    </p>
+
+                    <a href="join.html" class="projects-btn projects-btn-primary">
+                        اكتشف مجتمع NEXUS <span>↗</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Project Details Modal -->
+    <div class="project-modal" id="projectModal" aria-hidden="true">
+        <div class="project-modal-backdrop" data-close-modal></div>
+
+        <div class="project-modal-panel" role="dialog" aria-modal="true"
+             aria-labelledby="modalProjectTitle">
+
+            <button class="project-modal-close" id="closeProjectModal"
+                    type="button" aria-label="إغلاق">
+                ×
+            </button>
+
+            <div class="project-modal-content" id="projectModalContent">
+                <!-- Filled by projects.js -->
+            </div>
+
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">NEXUS<span>.</span></span>
+            </a>
+
+            <p>Think Together. Build Together.</p>
+
+            <span class="footer-copy">
+                © 2026 NEXUS University Club. All rights reserved.
+            </span>
+
+        </div>
+    </footer>
+
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>

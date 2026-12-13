@@ -1,0 +1,22 @@
+NEXUS WEBSITE - REPAIR NOTES
+============================
+
+1. Unified navigation labels in Arabic across the main and custom page headers.
+2. Fixed broken relative links in About and Departments navigation.
+3. Updated the shared responsive navbar so it keeps a stable font size and switches to a dropdown menu before the links become cramped.
+4. Kept Academy, Gallery, and Club Quest navigation visible on mobile/tablet instead of hiding the links.
+5. Added "Created by Eng. Youssef Abdelaziz" to every non-empty HTML page.
+6. Updated Projects video playback handling:
+   - Resolves video URLs relative to the current page.
+   - Calls load() after selecting the project.
+   - Attempts playback after the visitor clicks the play button.
+   - Keeps native controls available if browser autoplay is blocked.
+   - Shows a useful fallback message if a video cannot load.
+7. Remuxed the MP4 files to remove non-video metadata/data streams and enable fast-start playback.
+8. Added cache-busting versions to shared CSS and the Projects JavaScript.
+
+IMPORTANT:
+- Keep the folder structure unchanged when uploading to GitHub.
+- The video files must remain inside assets/videos/.
+- After replacing the website files on GitHub, refresh the browser with Ctrl + F5.
+- The ZIP's pages/contact.html was an empty placeholder in the supplied project, so it was left unchanged.

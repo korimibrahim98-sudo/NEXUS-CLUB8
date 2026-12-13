@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#070914">
+  <title>تسجيل الدخول | NEXUS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=13">
+  <link rel="stylesheet" href="../css/animations.css">
+  <link rel="stylesheet" href="../css/responsive.css?v=13">
+  <script src="../js/auth.js?v=11" defer></script>
+</head>
+<body data-auth-page="login">
+  <div class="background-effects">
+    <div class="glow glow-one"></div>
+    <div class="glow glow-two"></div>
+    <div class="grid-overlay"></div>
+  </div>
+  <main class="auth-page">
+    <section class="auth-card">
+      <div class="auth-brand">
+        <div class="logo-text">NEXUS<span>.</span></div>
+        <p>THINK · CREATE · CONNECT</p>
+      </div>
+      <h1>أهلاً بعودتك</h1>
+      <p class="auth-subtitle">اكتب أي اسم وكلمة مرور علشان تدخل مجتمع NEXUS</p>
+      <form class="auth-form" data-login-form autocomplete="off">
+        <div class="auth-field">
+          <label for="login-username">اسم المستخدم</label>
+          <input id="login-username" name="username" type="text" autocomplete="off" autocapitalize="none" placeholder="اكتب اسم المستخدم" required>
+        </div>
+        <div class="auth-field">
+          <label for="login-password">كلمة المرور</label>
+          <input id="login-password" name="password" type="password" autocomplete="new-password" placeholder="اكتب كلمة المرور" required>
+        </div>
+        <p class="auth-message" data-auth-message aria-live="polite"></p>
+        <button class="auth-submit" type="submit">تسجيل الدخول</button>
+      </form>
+      <p class="auth-switch">أول مرة هنا؟ <a href="register.html">الدخول من صفحة التسجيل</a></p>
+      <a class="auth-home" href="../index.html">العودة إلى الرئيسية</a>
+      <p class="auth-note">ده دخول تجريبي: أي اسم وأي كلمة مرور غير فارغين هيخلّوك تدخل. مش مطلوب إنشاء حساب حقيقي، والنظام مش وسيلة حماية.</p>
+    </section>
+  </main>
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>

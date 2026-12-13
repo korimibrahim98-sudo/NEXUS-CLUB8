@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXUS | Gallery</title>
+    <meta name="description" content="Explore the NEXUS technology gallery: robotics, electronics, student projects and teamwork.">
+
+    <link rel="stylesheet" href="../css/style.css?v=13">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css?v=13">
+    <link rel="stylesheet" href="../css/gallery-page.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="../js/auth.js" defer></script>
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/gallery.js" defer></script>
+</head>
+
+<body class="gallery-page">
+
+    <div class="gallery-background">
+        <div class="gallery-grid-bg"></div>
+        <div class="gallery-glow gallery-glow-one"></div>
+        <div class="gallery-glow gallery-glow-two"></div>
+    </div>
+
+    <!-- HEADER -->
+    <header class="gallery-header">
+
+        <a href="../index.html" class="gallery-logo">
+            <span class="gallery-logo-icon">N</span>
+            <span>NEXUS</span>
+        </a>
+
+        <nav class="gallery-nav">
+            <a href="../index.html">الرئيسية</a>
+            <a href="about.html">عن النادي</a>
+            <a href="departments.html">الأقسام</a>
+            <a href="events.html">الفعاليات</a>
+            <a href="projects.html">المشروعات</a>
+            <a href="members.html">الأعضاء</a>
+            <a href="quest.html">تحدي النادي</a>
+            <a href="gallery.html" class="active">معرض الصور</a>
+            <a href="academy.html">أكاديمية NEXUS</a>
+            <a href="blog.html">مدونة NEXUS</a>
+        </nav>
+
+        <a href="join.html" class="gallery-header-btn">Join NEXUS <span>↗</span></a>
+
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="gallery-hero">
+
+            <div class="gallery-hero-content">
+
+                <div class="gallery-eyebrow">
+                    <span class="gallery-live-dot"></span>
+                    NEXUS VISUAL ARCHIVE
+                </div>
+
+                <h1>
+                    Explore The
+                    <span>World Of Tech.</span>
+                </h1>
+
+                <p>
+                    Discover the world of electronics, robotics, innovation
+                    and creativity through our technology gallery.
+                    Every image represents an idea, an experiment or a new possibility.
+                </p>
+
+                <a href="#galleryCollection" class="gallery-hero-btn">
+                    Explore Gallery <span>↓</span>
+                </a>
+
+                <div class="gallery-hero-stats">
+                    <div>
+                        <strong>06</strong>
+                        <span>Categories</span>
+                    </div>
+
+                    <div>
+                        <strong>24+</strong>
+                        <span>Visuals</span>
+                    </div>
+
+                    <div>
+                        <strong>∞</strong>
+                        <span>Ideas</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="gallery-hero-visual">
+
+                <div class="gallery-visual-frame">
+                    <img
+                        src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=1000&q=85"
+                        alt="Modern robotics technology"
+                    >
+
+                    <div class="gallery-visual-label">
+                        <span>01 / TECHNOLOGY</span>
+                        <strong>Ideas Become Reality</strong>
+                    </div>
+                </div>
+
+                <div class="gallery-floating-card floating-card-one">
+                    <span>01</span>
+                    ROBOTICS
+                </div>
+
+                <div class="gallery-floating-card floating-card-two">
+                    <span>02</span>
+                    INNOVATION
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- COLLECTION -->
+        <section class="gallery-collection" id="galleryCollection">
+
+            <div class="gallery-section-heading">
+                <div>
+                    <span class="gallery-section-label">EXPLORE OUR WORLD</span>
+                    <h2>The <span>Gallery</span></h2>
+                    <p>A closer look at technology, creativity and student innovation.</p>
+                </div>
+
+                <div class="gallery-total">
+                    <span id="galleryCount">24</span>
+                    <small>IMAGES</small>
+                </div>
+            </div>
+
+            <!-- SEARCH -->
+            <div class="gallery-tools">
+
+                <div class="gallery-search">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="gallerySearch"
+                        placeholder="Search images..."
+                        aria-label="Search gallery images"
+                    >
+                </div>
+
+                <div class="gallery-filters" id="galleryFilters">
+
+                    <button class="gallery-filter active" data-filter="all">
+                        All
+                    </button>
+
+                    <button class="gallery-filter" data-filter="electronics">
+                        Electronics
+                    </button>
+
+                    <button class="gallery-filter" data-filter="robotics">
+                        Robotics
+                    </button>
+
+                    <button class="gallery-filter" data-filter="projects">
+                        Projects
+                    </button>
+
+                    <button class="gallery-filter" data-filter="teamwork">
+                        Teamwork
+                    </button>
+
+                    <button class="gallery-filter" data-filter="ai">
+                        AI & Technology
+                    </button>
+
+                    <button class="gallery-filter" data-filter="workspace">
+                        Workspace
+                    </button>
+
+                </div>
+
+            </div>
+
+            <!-- IMAGE GRID -->
+            <div class="gallery-grid" id="galleryGrid">
+
+                <!-- ELECTRONICS -->
+                <article class="gallery-card" data-category="electronics" data-title="Electronic Circuit Board">
+                    <button class="gallery-image-button" type="button" aria-label="Open Electronic Circuit Board image">
+                        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=900&q=85" alt="Electronic circuit board" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ELECTRONICS</span>
+                        <h3>Electronic Circuit Board</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="electronics" data-title="Microcontroller Components">
+                    <button class="gallery-image-button" type="button" aria-label="Open Microcontroller Components image">
+                        <img src="https://images.unsplash.com/photo-1553406830-ef2513450d76?auto=format&fit=crop&w=900&q=85" alt="Electronic components and circuit board" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ELECTRONICS</span>
+                        <h3>Microcontroller Components</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="electronics" data-title="Computer Hardware">
+                    <button class="gallery-image-button" type="button" aria-label="Open Computer Hardware image">
+                        <img src="https://images.unsplash.com/photo-1591799264318-7e6ef8ddb7ea?auto=format&fit=crop&w=900&q=85" alt="Computer hardware components" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ELECTRONICS</span>
+                        <h3>Computer Hardware</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="electronics" data-title="Electronic Engineering">
+                    <button class="gallery-image-button" type="button" aria-label="Open Electronic Engineering image">
+                        <img src="https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=900&q=85" alt="Electronic engineering workbench" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ELECTRONICS</span>
+                        <h3>Electronic Engineering</h3>
+                    </div>
+                </article>
+
+                <!-- ROBOTICS -->
+                <article class="gallery-card" data-category="robotics" data-title="Modern Robot">
+                    <button class="gallery-image-button" type="button" aria-label="Open Modern Robot image">
+                        <img src="https://images.unsplash.com/photo-1485827404703-89b55fcc595e?auto=format&fit=crop&w=900&q=85" alt="Modern robot" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ROBOTICS</span>
+                        <h3>Modern Robot</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="robotics" data-title="Robotics Development">
+                    <button class="gallery-image-button" type="button" aria-label="Open Robotics Development image">
+                        <img src="https://images.unsplash.com/photo-1535378620166-273708d44e4c?auto=format&fit=crop&w=900&q=85" alt="Robotics development" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ROBOTICS</span>
+                        <h3>Robotics Development</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="robotics" data-title="Industrial Robotics">
+                    <button class="gallery-image-button" type="button" aria-label="Open Industrial Robotics image">
+                        <img src="https://images.unsplash.com/photo-1565043589221-1a6fd9ae45c7?auto=format&fit=crop&w=900&q=85" alt="Industrial robotics equipment" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ROBOTICS</span>
+                        <h3>Industrial Robotics</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="robotics" data-title="Robot Technology">
+                    <button class="gallery-image-button" type="button" aria-label="Open Robot Technology image">
+                        <img src="https://images.unsplash.com/photo-1581092580497-e0d23cbdf1dc?auto=format&fit=crop&w=900&q=85" alt="Robot technology project" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>ROBOTICS</span>
+                        <h3>Robot Technology</h3>
+                    </div>
+                </article>
+
+                <!-- PROJECTS -->
+                <article class="gallery-card" data-category="projects" data-title="Engineering Project">
+                    <button class="gallery-image-button" type="button" aria-label="Open Engineering Project image">
+                        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=900&q=85" alt="Engineering project development" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>PROJECTS</span>
+                        <h3>Engineering Project</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="projects" data-title="Prototype Development">
+                    <button class="gallery-image-button" type="button" aria-label="Open Prototype Development image">
+                        <img src="https://images.unsplash.com/photo-1581092160562-40aa08e78837?auto=format&fit=crop&w=900&q=85" alt="Prototype development" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>PROJECTS</span>
+                        <h3>Prototype Development</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="projects" data-title="Smart Technology">
+                    <button class="gallery-image-button" type="button" aria-label="Open Smart Technology image">
+                        <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=900&q=85" alt="Technology project teamwork" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>PROJECTS</span>
+                        <h3>Smart Technology</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="projects" data-title="Creative Engineering">
+                    <button class="gallery-image-button" type="button" aria-label="Open Creative Engineering image">
+                        <img src="https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=900&q=85" alt="Creative engineering project" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>PROJECTS</span>
+                        <h3>Creative Engineering</h3>
+                    </div>
+                </article>
+
+                <!-- TEAMWORK -->
+                <article class="gallery-card" data-category="teamwork" data-title="Team Collaboration">
+                    <button class="gallery-image-button" type="button" aria-label="Open Team Collaboration image">
+                        <img src="https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85" alt="Team collaboration" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>TEAMWORK</span>
+                        <h3>Team Collaboration</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="teamwork" data-title="Students Working Together">
+                    <button class="gallery-image-button" type="button" aria-label="Open Students Working Together image">
+                        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=900&q=85" alt="Students working together" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>TEAMWORK</span>
+                        <h3>Students Working Together</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="teamwork" data-title="Technical Discussion">
+                    <button class="gallery-image-button" type="button" aria-label="Open Technical Discussion image">
+                        <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?auto=format&fit=crop&w=900&q=85" alt="Technical team discussion" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>TEAMWORK</span>
+                        <h3>Technical Discussion</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="teamwork" data-title="Creative Team Meeting">
+                    <button class="gallery-image-button" type="button" aria-label="Open Creative Team Meeting image">
+                        <img src="https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=900&q=85" alt="Creative team meeting" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>TEAMWORK</span>
+                        <h3>Creative Team Meeting</h3>
+                    </div>
+                </article>
+
+                <!-- AI & TECHNOLOGY -->
+                <article class="gallery-card" data-category="ai" data-title="Artificial Intelligence">
+                    <button class="gallery-image-button" type="button" aria-label="Open Artificial Intelligence image">
+                        <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?auto=format&fit=crop&w=900&q=85" alt="Artificial intelligence concept" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>AI & TECHNOLOGY</span>
+                        <h3>Artificial Intelligence</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="ai" data-title="Digital Innovation">
+                    <button class="gallery-image-button" type="button" aria-label="Open Digital Innovation image">
+                        <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?auto=format&fit=crop&w=900&q=85" alt="Digital technology innovation" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>AI & TECHNOLOGY</span>
+                        <h3>Digital Innovation</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="ai" data-title="Future Technology">
+                    <button class="gallery-image-button" type="button" aria-label="Open Future Technology image">
+                        <img src="https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=900&q=85" alt="Future technology concept" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>AI & TECHNOLOGY</span>
+                        <h3>Future Technology</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="ai" data-title="Computer Science">
+                    <button class="gallery-image-button" type="button" aria-label="Open Computer Science image">
+                        <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=900&q=85" alt="Computer science and digital technology" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>AI & TECHNOLOGY</span>
+                        <h3>Computer Science</h3>
+                    </div>
+                </article>
+
+                <!-- WORKSPACE -->
+                <article class="gallery-card" data-category="workspace" data-title="Modern Tech Workspace">
+                    <button class="gallery-image-button" type="button" aria-label="Open Modern Tech Workspace image">
+                        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=85" alt="Modern technology workspace" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>WORKSPACE</span>
+                        <h3>Modern Tech Workspace</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="workspace" data-title="Developer Setup">
+                    <button class="gallery-image-button" type="button" aria-label="Open Developer Setup image">
+                        <img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=900&q=85" alt="Developer workspace setup" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>WORKSPACE</span>
+                        <h3>Developer Setup</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="workspace" data-title="Creative Workstation">
+                    <button class="gallery-image-button" type="button" aria-label="Open Creative Workstation image">
+                        <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=900&q=85" alt="Creative workstation" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>WORKSPACE</span>
+                        <h3>Creative Workstation</h3>
+                    </div>
+                </article>
+
+                <article class="gallery-card" data-category="workspace" data-title="Digital Work Environment">
+                    <button class="gallery-image-button" type="button" aria-label="Open Digital Work Environment image">
+                        <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?auto=format&fit=crop&w=900&q=85" alt="Digital work environment" loading="lazy">
+                        <span class="gallery-image-overlay"><span>↗</span></span>
+                    </button>
+                    <div class="gallery-card-info">
+                        <span>WORKSPACE</span>
+                        <h3>Digital Work Environment</h3>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="gallery-empty" id="galleryEmpty" hidden>
+                <span>⌕</span>
+                <h3>No Images Found</h3>
+                <p>Try another search or select a different category.</p>
+            </div>
+
+        </section>
+
+        <!-- BOTTOM BANNER -->
+        <section class="gallery-banner">
+            <div>
+                <span>THINK. BUILD. INNOVATE.</span>
+                <h2>Every Great Idea Starts Somewhere.</h2>
+                <p>Explore technology, learn new skills and turn your ideas into projects.</p>
+            </div>
+
+            <a href="projects.html">Explore Projects <span>↗</span></a>
+        </section>
+
+    </main>
+
+    <!-- LIGHTBOX -->
+    <div class="gallery-lightbox" id="galleryLightbox" aria-hidden="true">
+
+        <button class="lightbox-close" id="lightboxClose" type="button" aria-label="Close image viewer">
+            ×
+        </button>
+
+        <button class="lightbox-arrow lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image">
+            ‹
+        </button>
+
+        <div class="lightbox-content">
+            <img src="" alt="" id="lightboxImage">
+
+            <div class="lightbox-caption">
+                <span id="lightboxCategory"></span>
+                <h3 id="lightboxTitle"></h3>
+                <small id="lightboxCounter"></small>
+            </div>
+        </div>
+
+        <button class="lightbox-arrow lightbox-next" id="lightboxNext" type="button" aria-label="Next image">
+            ›
+        </button>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="gallery-footer">
+        <a href="../index.html" class="gallery-footer-logo">NEXUS</a>
+        <p>Explore. Create. Innovate.</p>
+        <span>© 2026 NEXUS University Club — Academic Demo Project</span>
+    </footer>
+
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>

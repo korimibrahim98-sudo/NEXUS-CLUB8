@@ -1,0 +1,599 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Keep the existing NEXUS demo login system -->
+    <script>
+    (function () {
+        document.documentElement.style.visibility = 'hidden';
+
+        var hasSession = false;
+        try {
+            hasSession = Boolean(sessionStorage.getItem('nexus_demo_session_v1'));
+        } catch (error) {}
+
+        if (!hasSession) {
+            var next = location.pathname + location.search + location.hash;
+            location.replace('login.html?next=' + encodeURIComponent(next));
+            return;
+        }
+
+        document.documentElement.style.visibility = 'visible';
+    })();
+    </script>
+
+    <title>الفعاليات | NEXUS University Club</title>
+    <meta name="description" content="اكتشف فعاليات NEXUS وورش العمل والمسابقات واللقاءات والأنشطة الطلابية التقنية والإبداعية.">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="../css/style.css?v=13">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css?v=13">
+    <link rel="stylesheet" href="../css/events-page.css">
+
+    <script src="../js/navigation.js" defer></script>
+    <script src="../js/animations.js" defer></script>
+    <script src="../js/main.js" defer></script>
+    <script src="../js/auth.js?v=11" defer></script>
+    <script src="../js/events.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Background Effects -->
+    <div class="background-effects">
+        <div class="glow glow-one"></div>
+        <div class="glow glow-two"></div>
+        <div class="grid-overlay"></div>
+    </div>
+
+    <!-- Navbar -->
+    <header class="navbar">
+        <div class="container nav-container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">NEXUS<span>.</span></span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle" type="button"
+                    aria-label="Open menu" aria-expanded="false"
+                    aria-controls="navMenu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <nav class="nav-menu" id="navMenu">
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="../index.html">الرئيسية</a></li>
+                    <li><a href="about.html">عن النادي</a></li>
+                    <li><a href="departments.html">الأقسام</a></li>
+                    <li><a href="events.html" class="active">الفعاليات</a></li>
+                    <li><a href="projects.html">المشروعات</a></li>
+                    <li><a href="members.html">الأعضاء</a></li>
+                    <li><a href="quest.html">تحدي النادي</a></li>
+                    <li><a href="gallery.html">معرض الصور</a></li>
+                    <li><a href="academy.html">أكاديمية NEXUS</a></li>
+                    <li><a href="blog.html">مدونة NEXUS</a></li>
+                    <li class="auth-login-item"><a href="login.html">تسجيل الدخول</a></li>
+                </ul>
+            </nav>
+
+            <a href="join.html" class="nav-join">
+                انضم إلينا <span>↗</span>
+            </a>
+
+        </div>
+    </header>
+
+    <main class="events-page">
+
+        <!-- مقدمة صفحة الفعاليات -->
+        <section class="events-hero">
+            <div class="container events-hero-grid">
+
+                <div class="events-hero-content">
+                    <span class="events-eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        تجربة NEXUS
+                    </span>
+
+                    <h1>
+                        أكثر من مجرد فعاليات.
+                        <span>تجارب تصنع خبرتك وتطور مهاراتك.</span>
+                    </h1>
+
+                    <p>
+                        اكتشف ورش العمل والمسابقات واللقاءات التقنية والتحديات الإبداعية والأنشطة الطلابية التي تحول الفضول إلى مهارات، والأفكار إلى تجارب عملية.
+                    </p>
+
+                    <div class="events-hero-actions">
+                        <a href="#upcoming-events" class="events-btn events-btn-primary">
+                            استكشف الفعاليات <span>↘</span>
+                        </a>
+
+                        <a href="#event-categories" class="events-btn events-btn-outline">
+                            استكشف التصنيفات
+                        </a>
+                    </div>
+
+                    <div class="events-hero-note">
+                        <span class="note-icon">✦</span>
+                        تعلّم شيئًا جديدًا، وتعرّف على أشخاص يشاركونك الاهتمام، وابدأ في تنفيذ أفكارك.
+                    </div>
+                </div>
+
+                <div class="events-hero-visual">
+                    <div class="hero-visual-orbit orbit-a"></div>
+                    <div class="hero-visual-orbit orbit-b"></div>
+                    <div class="hero-visual-orbit orbit-c"></div>
+
+                    <div class="hero-visual-core">
+                        <span class="core-n">N</span>
+                        <span class="core-label">فعاليات NEXUS</span>
+                    </div>
+
+                    <div class="visual-event-card visual-card-top">
+                        <span>⌘</span>
+                        <div>
+                            <strong>تحديات تقنية</strong>
+                            <small>فكّر. نفّذ. ابتكر.</small>
+                        </div>
+                    </div>
+
+                    <div class="visual-event-card visual-card-bottom">
+                        <span>⚙</span>
+                        <div>
+                            <strong>الروبوتات</strong>
+                            <small>حوّل الأفكار إلى واقع.</small>
+                        </div>
+                    </div>
+
+                    <div class="visual-event-card visual-card-side">
+                        <span>✦</span>
+                        <div>
+                            <strong>ورش العمل</strong>
+                            <small>التعلّم بالتطبيق.</small>
+                        </div>
+                    </div>
+
+                    <span class="visual-particle particle-a"></span>
+                    <span class="visual-particle particle-b"></span>
+                    <span class="visual-particle particle-c"></span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- إحصائيات سريعة -->
+        <section class="events-stats-section">
+            <div class="container events-stats">
+
+                <div class="event-stat">
+                    <span class="stat-icon">◈</span>
+                    <div>
+                        <strong>12</strong>
+                        <span>فعالية مقترحة</span>
+                    </div>
+                </div>
+
+                <div class="event-stat">
+                    <span class="stat-icon">⌘</span>
+                    <div>
+                        <strong>06</strong>
+                        <span>تصنيفات للأنشطة</span>
+                    </div>
+                </div>
+
+                <div class="event-stat">
+                    <span class="stat-icon">✧</span>
+                    <div>
+                        <strong>كل المستويات</strong>
+                        <span>من المبتدئ إلى المتقدم</span>
+                    </div>
+                </div>
+
+                <div class="event-stat">
+                    <span class="stat-icon">◎</span>
+                    <div>
+                        <strong>مجتمع واحد</strong>
+                        <span>فرص وتجارب متعددة</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- الفعالية المميزة -->
+        <section class="featured-event-section">
+            <div class="container">
+
+                <div class="section-heading events-section-heading">
+                    <div>
+                        <span class="events-section-label">فعالية مميزة</span>
+                        <h2>تجربة <span>مميزة</span></h2>
+                    </div>
+                    <p>
+                        تجربة مميزة تجمع مهارات مختلفة وأقسام النادي والعقول المبدعة في يوم واحد.
+                    </p>
+                </div>
+
+                <article class="featured-event-card">
+
+                    <div class="featured-event-art">
+                        <div class="featured-art-glow"></div>
+                        <span class="featured-art-small">تقدم NEXUS</span>
+                        <div class="featured-art-title">
+                            <span>TECH</span>
+                            <strong>FEST</strong>
+                            <small>تعلّم · ابتكر · نافس</small>
+                        </div>
+                        <div class="featured-art-decoration decoration-one">⌘</div>
+                        <div class="featured-art-decoration decoration-two">✧</div>
+                        <div class="featured-art-decoration decoration-three">⚙</div>
+                    </div>
+
+                    <div class="featured-event-info">
+                        <div class="event-card-topline">
+                            <span class="event-type-pill">الفعالية الرئيسية</span>
+                            <span class="event-status status-planned">مقترحة</span>
+                        </div>
+
+                        <h3>مهرجان NEXUS للتكنولوجيا 2027</h3>
+
+                        <p>
+                            مهرجان تقني متنوع يضم تحديات Programming وعروض Robotics ولقاءات عن AI ومعارض إبداعية ومشروعات طلابية وتجارب تفاعلية.
+                        </p>
+
+                        <div class="featured-event-details">
+                            <span>▦ أبريل 2027</span>
+                            <span>◷ فعالية على مدار اليوم</span>
+                            <span>⌖ الحرم الجامعي</span>
+                        </div>
+
+                        <div class="featured-event-bottom">
+                            <span class="featured-note">
+                                تصور مقترح لفعالية رئيسية
+                            </span>
+                            <button class="events-text-btn" type="button"
+                                    data-event-details="techfest">
+                                اكتشف تفاصيل الفعالية <span>↗</span>
+                            </button>
+                        </div>
+                    </div>
+
+                </article>
+            </div>
+        </section>
+
+        <!-- تصنيفات الفعاليات -->
+        <section class="event-categories-section" id="event-categories">
+            <div class="container">
+
+                <div class="section-heading events-section-heading centered-heading">
+                    <div>
+                        <span class="events-section-label">اختر ما يناسب اهتمامك</span>
+                        <h2>استكشف <span>تصنيفات الفعاليات</span></h2>
+                    </div>
+                    <p>
+                        طرق متنوعة للتعلم والتجربة والتعاون واكتشاف قدراتك.
+                    </p>
+                </div>
+
+                <div class="event-category-grid">
+
+                    <a href="#upcoming-events" class="event-category-card" data-category-link="workshop">
+                        <span class="category-icon">⌘</span>
+                        <h3>ورش العمل</h3>
+                        <p>لقاءات تطبيقية تحول المفاهيم الجديدة إلى مهارات يمكنك استخدامها.</p>
+                        <span class="category-link">استكشف ورش العمل ↗</span>
+                    </a>
+
+                    <a href="#upcoming-events" class="event-category-card" data-category-link="competition">
+                        <span class="category-icon">♜</span>
+                        <h3>المسابقات</h3>
+                        <p>تحديات ودية تشجع على حل المشكلات والعمل الجماعي.</p>
+                        <span class="category-link">استكشف المسابقات ↗</span>
+                    </a>
+
+                    <a href="#upcoming-events" class="event-category-card" data-category-link="talk">
+                        <span class="category-icon">◉</span>
+                        <h3>محاضرات وندوات</h3>
+                        <p>اكتشف مجالات جديدة واستفد من النقاشات والعروض التوضيحية.</p>
+                        <span class="category-link">استكشف اللقاءات ↗</span>
+                    </a>
+
+                    <a href="#upcoming-events" class="event-category-card" data-category-link="showcase">
+                        <span class="category-icon">◇</span>
+                        <h3>معارض المشروعات</h3>
+                        <p>اعرض الأفكار والمشروعات وشارك إبداع الطلاب.</p>
+                        <span class="category-link">استكشف المعارض ↗</span>
+                    </a>
+
+                    <a href="#upcoming-events" class="event-category-card" data-category-link="community">
+                        <span class="category-icon">◎</span>
+                        <h3>أنشطة مجتمعية</h3>
+                        <p>تعرّف على زملاء جدد وتبادل الأفكار وابنِ علاقات مفيدة.</p>
+                        <span class="category-link">استكشف الأنشطة المجتمعية ↗</span>
+                    </a>
+
+                    <a href="#upcoming-events" class="event-category-card" data-category-link="career">
+                        <span class="category-icon">✧</span>
+                        <h3>مهارات مهنية</h3>
+                        <p>طوّر مهارات التواصل والقيادة والاستعداد للحياة المهنية.</p>
+                        <span class="category-link">استكشف المهارات ↗</span>
+                    </a>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- قائمة الفعاليات -->
+        <section class="upcoming-events-section" id="upcoming-events">
+            <div class="container">
+
+                <div class="section-heading events-section-heading">
+                    <div>
+                        <span class="events-section-label">اكتشف ما نقدمه</span>
+                        <h2>استكشف <span>فعالياتنا</span></h2>
+                    </div>
+                    <p>
+                        تصفح برنامج الأنشطة المقترح واختر التجربة التي تناسب اهتماماتك.
+                    </p>
+                </div>
+
+                <!-- Search and Filters -->
+                <div class="events-controls">
+
+                    <div class="events-search">
+                        <span>⌕</span>
+                        <input type="search" id="eventSearch"
+                               placeholder="ابحث عن فعالية أو مجال أو مهارة..."
+                               aria-label="البحث عن الفعاليات">
+                    </div>
+
+                    <div class="events-filters" id="eventFilters">
+                        <button class="event-filter active" type="button" data-filter="all">كل الفعاليات</button>
+                        <button class="event-filter" type="button" data-filter="workshop">ورش العمل</button>
+                        <button class="event-filter" type="button" data-filter="competition">المسابقات</button>
+                        <button class="event-filter" type="button" data-filter="talk">اللقاءات</button>
+                        <button class="event-filter" type="button" data-filter="showcase">المعارض</button>
+                        <button class="event-filter" type="button" data-filter="community">أنشطة مجتمعية</button>
+                        <button class="event-filter" type="button" data-filter="career">مهارات مهنية</button>
+                    </div>
+
+                </div>
+
+                <div class="events-results-line">
+                    <span id="eventsResultsCount">عرض كل الفعاليات</span>
+                    <span class="sample-calendar-label">البرنامج المقترح لعام 2027</span>
+                </div>
+
+                <!-- Event Cards are rendered by events.js -->
+                <div class="events-grid" id="eventsGrid"></div>
+
+                <div class="events-empty-state" id="eventsEmpty" hidden>
+                    <span>⌕</span>
+                    <h3>لم يتم العثور على فعاليات</h3>
+                    <p>جرّب كلمة بحث أخرى أو اختر تصنيفًا مختلفًا.</p>
+                    <button type="button" id="resetEventFilters">عرض كل الفعاليات</button>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- خطوات المشاركة -->
+        <section class="event-journey-section">
+            <div class="container">
+
+                <div class="section-heading events-section-heading centered-heading">
+                    <div>
+                        <span class="events-section-label">خطوتك التالية</span>
+                        <h2>كيف تشارك في <span>فعالية</span></h2>
+                    </div>
+                    <p>
+                        المشاركة بسيطة. إليك الخطوات المقترحة لخوض تجربة الفعالية.
+                    </p>
+                </div>
+
+                <div class="event-journey-grid">
+
+                    <div class="journey-step">
+                        <span class="journey-number">01</span>
+                        <div class="journey-icon">⌕</div>
+                        <h3>اكتشف</h3>
+                        <p>تصفح الفعاليات واختر ما يناسب اهتماماتك.</p>
+                    </div>
+
+                    <div class="journey-step">
+                        <span class="journey-number">02</span>
+                        <div class="journey-icon">▤</div>
+                        <h3>اقرأ التفاصيل</h3>
+                        <p>راجع موضوع الفعالية ومستواها وطريقتها ومتطلباتها.</p>
+                    </div>
+
+                    <div class="journey-step">
+                        <span class="journey-number">03</span>
+                        <div class="journey-icon">✉</div>
+                        <h3>سجّل اهتمامك</h3>
+                        <p>تابع إعلان التسجيل الرسمي عند إتاحته.</p>
+                    </div>
+
+                    <div class="journey-step">
+                        <span class="journey-number">04</span>
+                        <div class="journey-icon">✦</div>
+                        <h3>شارك</h3>
+                        <p>احضر وشارك وتعاون واستفد من التجربة.</p>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- تنظيم الفعاليات -->
+        <section class="event-organizing-section">
+            <div class="container event-organizing-card">
+
+                <div class="organizing-content">
+                    <span class="events-section-label">كن جزءًا من الفريق</span>
+                    <h2>لديك فكرة <span>لفعالية؟</span></h2>
+                    <p>
+                        الفعاليات المميزة تبدأ بأشخاص لديهم رغبة في تقديم شيء مفيد. يمكن لأعضاء NEXUS اقتراح الأفكار والمساعدة في التنظيم ودعم الورش والتعاون بين الأقسام.
+                    </p>
+
+                    <a href="join.html" class="events-btn events-btn-primary">
+                        شارك معنا <span>↗</span>
+                    </a>
+                </div>
+
+                <div class="organizing-visual">
+                    <div class="organizing-circle circle-one"></div>
+                    <div class="organizing-circle circle-two"></div>
+                    <div class="organizing-symbol">N<span>+</span></div>
+                    <span class="organizing-floating floating-one">أفكار</span>
+                    <span class="organizing-floating floating-two">أشخاص</span>
+                    <span class="organizing-floating floating-three">تأثير</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- الأسئلة الشائعة -->
+        <section class="events-faq-section">
+            <div class="container">
+
+                <div class="section-heading events-section-heading centered-heading">
+                    <div>
+                        <span class="events-section-label">معلومات تهمك</span>
+                        <h2>الأسئلة <span>الشائعة</span></h2>
+                    </div>
+                </div>
+
+                <div class="events-faq-list">
+
+                    <details class="events-faq-item">
+                        <summary>هل أحتاج إلى خبرة سابقة للمشاركة في فعاليات NEXUS؟</summary>
+                        <p>
+                            ليس بالضرورة. كثير من الورش التمهيدية والأنشطة المجتمعية مناسبة للمبتدئين، كما توضح تفاصيل كل فعالية المستوى المقترح لها.
+                        </p>
+                    </details>
+
+                    <details class="events-faq-item">
+                        <summary>هل يمكن لطلاب الأقسام المختلفة المشاركة؟</summary>
+                        <p>
+                            نعم، كثير من أنشطة NEXUS مصممة لجمع طلاب من اهتمامات وأقسام مختلفة، خصوصًا التحديات الجماعية ومعارض المشروعات.
+                        </p>
+                    </details>
+
+                    <details class="events-faq-item">
+                        <summary>هل أحتاج إلى إحضار Laptop؟</summary>
+                        <p>
+                            يعتمد ذلك على نوع الفعالية. وسيذكر الإعلان النهائي أي أدوات أو تجهيزات مطلوبة.
+                        </p>
+                    </details>
+
+                    <details class="events-faq-item">
+                        <summary>هل المشاركة في الفعاليات مجانية؟</summary>
+                        <p>
+                            سيتم توضيح تفاصيل المشاركة وأي رسوم محتملة ضمن الإعلان الرسمي لكل فعالية.
+                        </p>
+                    </details>
+
+                    <details class="events-faq-item">
+                        <summary>كيف يمكنني الانضمام إلى فريق التنظيم؟</summary>
+                        <p>
+                            يمكنك زيارة صفحة الانضمام لمعرفة طرق المشاركة في NEXUS والمساهمة في الأنشطة القادمة.
+                        </p>
+                    </details>
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- نافذة تفاصيل الفعالية -->
+    <div class="event-modal" id="eventModal" aria-hidden="true">
+        <div class="event-modal-backdrop" data-close-modal></div>
+
+        <div class="event-modal-content" role="dialog"
+             aria-modal="true" aria-labelledby="modalEventTitle">
+
+            <button class="event-modal-close" type="button"
+                    aria-label="إغلاق التفاصيل" data-close-modal>×</button>
+
+            <span class="modal-event-category" id="modalEventCategory">فعالية</span>
+            <h2 id="modalEventTitle">عنوان الفعالية</h2>
+            <p class="modal-event-description" id="modalEventDescription"></p>
+
+            <div class="modal-event-meta" id="modalEventMeta"></div>
+
+            <div class="modal-event-extra modal-detail-section">
+                <h3>هدف الفعالية</h3>
+                <p id="modalEventObjective"></p>
+            </div>
+
+            <div class="modal-event-extra modal-detail-section">
+                <h3>تفاصيل الفعالية والأنشطة</h3>
+                <ul id="modalEventAgenda"></ul>
+            </div>
+
+            <div class="modal-event-extra modal-detail-section">
+                <h3>ماذا ستستفيد؟</h3>
+                <ul id="modalEventOutcomes"></ul>
+            </div>
+
+            <div class="modal-event-extra modal-detail-section">
+                <h3>أبرز محاور الفعالية</h3>
+                <ul id="modalEventHighlights"></ul>
+            </div>
+
+            <div class="modal-audience-grid">
+                <div class="modal-detail-section"><h3>لمن هذه الفعالية؟</h3><p id="modalEventAudience"></p></div>
+                <div class="modal-detail-section"><h3>المتطلبات</h3><p id="modalEventRequirements"></p></div>
+            </div>
+
+            <div class="modal-demo-notice">
+                <strong>تنويه خاص بالمشروع التجريبي</strong>
+                <p>
+                    هذه فعالية مقترحة ضمن نموذج المشروع الجامعي. التواريخ والأماكن ومواعيد التسجيل المعروضة أمثلة توضيحية وليست إعلانات فعلية.
+                </p>
+            </div>
+
+            <button class="events-btn events-btn-primary modal-close-action"
+                    type="button" data-close-modal>
+                حسنًا
+            </button>
+
+        </div>
+    </div>
+
+    <!-- تذييل الصفحة -->
+    <footer class="footer">
+        <div class="container footer-container">
+
+            <a href="../index.html" class="logo">
+                <span class="logo-icon">N</span>
+                <span class="logo-text">NEXUS<span>.</span></span>
+            </a>
+
+            <p>نفكر معًا. ونبني معًا.</p>
+
+            <span class="footer-copy">
+                © 2026 نادي NEXUS الجامعي. جميع الحقوق محفوظة.
+            </span>
+
+        </div>
+    </footer>
+
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>

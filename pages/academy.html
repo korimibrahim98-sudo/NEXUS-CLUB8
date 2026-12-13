@@ -1,0 +1,437 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b18">
+    <title>NEXUS | Academy</title>
+
+    <link rel="stylesheet" href="../css/style.css?v=13">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css?v=13">
+    <link rel="stylesheet" href="../css/academy-page.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="academy-page">
+
+    <div class="academy-background">
+        <div class="academy-grid"></div>
+        <span class="academy-glow glow-one"></span>
+        <span class="academy-glow glow-two"></span>
+    </div>
+
+    <header class="academy-header">
+        <a href="../index.html" class="academy-logo">
+            <span class="academy-logo-icon">N</span>
+            <span>NEXUS</span>
+        </a>
+
+        <nav class="academy-nav">
+            <a href="../index.html">الرئيسية</a>
+            <a href="about.html">عن النادي</a>
+            <a href="departments.html">الأقسام</a>
+            <a href="events.html">الفعاليات</a>
+            <a href="projects.html">المشروعات</a>
+            <a href="members.html">الأعضاء</a>
+            <a href="quest.html">تحدي النادي</a>
+            <a href="gallery.html">معرض الصور</a>
+            <a href="academy.html" class="active">أكاديمية NEXUS</a>
+            <a href="blog.html">مدونة NEXUS</a>
+        </nav>
+
+        <a href="blog.html" class="academy-nav-cta">Explore Blog ↗</a>
+    </header>
+
+    <main class="academy-main">
+
+        <!-- HERO -->
+        <section class="academy-hero">
+
+            <div class="academy-hero-content">
+                <span class="academy-eyebrow">
+                    <span class="academy-dot"></span>
+                    NEXUS KNOWLEDGE CENTER
+                </span>
+
+                <h1>
+                    LEARN.
+                    <span>BUILD.</span>
+                    INNOVATE.
+                </h1>
+
+                <p>
+                    Discover new technologies, follow structured learning paths,
+                    and develop the skills you need to turn your ideas into reality.
+                </p>
+
+                <div class="academy-hero-actions">
+                    <a href="#learningPaths" class="academy-primary-btn">
+                        Explore Courses <span>→</span>
+                    </a>
+
+                    <a href="#resources" class="academy-secondary-btn">
+                        Learning Resources
+                    </a>
+                </div>
+
+                <div class="academy-hero-stats">
+                    <div>
+                        <strong>08</strong>
+                        <span>Learning Paths</span>
+                    </div>
+                    <div>
+                        <strong>06</strong>
+                        <span>Tech Fields</span>
+                    </div>
+                    <div>
+                        <strong>12+</strong>
+                        <span>Learning Resources</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="academy-hero-visual">
+                <div class="academy-visual-ring ring-one"></div>
+                <div class="academy-visual-ring ring-two"></div>
+                <div class="academy-visual-ring ring-three"></div>
+
+                <div class="academy-visual-center">
+                    <span>⌘</span>
+                    <strong>NEXUS</strong>
+                    <small>ACADEMY</small>
+                </div>
+
+                <div class="academy-floating-card floating-card-one">
+                    <span>01</span>
+                    <div>
+                        <strong>CODE</strong>
+                        <small>Programming</small>
+                    </div>
+                </div>
+
+                <div class="academy-floating-card floating-card-two">
+                    <span>02</span>
+                    <div>
+                        <strong>CREATE</strong>
+                        <small>Engineering</small>
+                    </div>
+                </div>
+
+                <div class="academy-floating-card floating-card-three">
+                    <span>03</span>
+                    <div>
+                        <strong>DISCOVER</strong>
+                        <small>Artificial Intelligence</small>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- LEARNING PATHS -->
+        <section class="academy-section" id="learningPaths">
+
+            <div class="academy-section-heading">
+                <div>
+                    <span class="academy-section-label">START YOUR JOURNEY</span>
+                    <h2>Learning Paths</h2>
+                    <p>
+                        Choose a field, explore its learning path, and start developing your skills.
+                    </p>
+                </div>
+
+                <span class="academy-section-number">01 / 03</span>
+            </div>
+
+            <div class="academy-toolbar">
+                <div class="academy-search">
+                    <span>⌕</span>
+                    <input
+                        type="search"
+                        id="courseSearch"
+                        placeholder="Search courses or technologies..."
+                        autocomplete="off"
+                    >
+                </div>
+
+                <div class="academy-filters" id="courseFilters">
+                    <button class="filter-btn active" data-filter="all">All Fields</button>
+                    <button class="filter-btn" data-filter="programming">Programming</button>
+                    <button class="filter-btn" data-filter="web">Web Development</button>
+                    <button class="filter-btn" data-filter="robotics">Robotics</button>
+                    <button class="filter-btn" data-filter="ai">Artificial Intelligence</button>
+                    <button class="filter-btn" data-filter="cybersecurity">Cybersecurity</button>
+                    <button class="filter-btn" data-filter="data">Data Science</button>
+                </div>
+            </div>
+
+            <div class="academy-course-grid" id="courseGrid">
+
+                <!-- Courses generated by JavaScript -->
+
+            </div>
+
+            <div class="academy-empty" id="courseEmpty">
+                <span>⌕</span>
+                <h3>No Courses Found</h3>
+                <p>Try another search or choose a different category.</p>
+            </div>
+
+        </section>
+
+        <!-- FEATURED LEARNING -->
+        <section class="academy-featured">
+
+            <div class="featured-content">
+                <span class="academy-section-label">FEATURED LEARNING</span>
+
+                <h2>
+                    From Beginner
+                    <span>To Developer.</span>
+                </h2>
+
+                <p>
+                    Start with the fundamentals of web development.
+                    Learn HTML, CSS, and JavaScript, then build your own interactive projects.
+                </p>
+
+                <div class="featured-steps">
+                    <div class="featured-step">
+                        <span>01</span>
+                        <div>
+                            <strong>HTML Fundamentals</strong>
+                            <small>Understand web page structure.</small>
+                        </div>
+                    </div>
+
+                    <div class="featured-step">
+                        <span>02</span>
+                        <div>
+                            <strong>CSS & Responsive Design</strong>
+                            <small>Build modern and responsive interfaces.</small>
+                        </div>
+                    </div>
+
+                    <div class="featured-step">
+                        <span>03</span>
+                        <div>
+                            <strong>JavaScript Basics</strong>
+                            <small>Add interaction and functionality.</small>
+                        </div>
+                    </div>
+                </div>
+
+                <a href="https://www.freecodecamp.org/learn/" target="_blank" rel="noopener noreferrer" class="academy-primary-btn">
+                    Start Learning <span>↗</span>
+                </a>
+            </div>
+
+            <div class="featured-visual">
+                <div class="code-window">
+                    <div class="code-window-header">
+                        <div class="window-dots">
+                            <i></i><i></i><i></i>
+                        </div>
+                        <span>index.html</span>
+                    </div>
+
+                    <div class="code-lines">
+                        <p><span class="code-purple">&lt;!DOCTYPE</span> <span class="code-cyan">html</span><span class="code-purple">&gt;</span></p>
+                        <p><span class="code-purple">&lt;html&gt;</span></p>
+                        <p class="code-indent"><span class="code-purple">&lt;head&gt;</span></p>
+                        <p class="code-indent-two"><span class="code-purple">&lt;title&gt;</span>My First Project<span class="code-purple">&lt;/title&gt;</span></p>
+                        <p class="code-indent"><span class="code-purple">&lt;/head&gt;</span></p>
+                        <p class="code-indent"><span class="code-purple">&lt;body&gt;</span></p>
+                        <p class="code-indent-two"><span class="code-purple">&lt;h1&gt;</span><span class="code-green">Hello, NEXUS!</span><span class="code-purple">&lt;/h1&gt;</span></p>
+                        <p class="code-indent-two"><span class="code-purple">&lt;p&gt;</span>Start your journey.<span class="code-purple">&lt;/p&gt;</span></p>
+                        <p class="code-indent"><span class="code-purple">&lt;/body&gt;</span></p>
+                        <p><span class="code-purple">&lt;/html&gt;</span></p>
+                    </div>
+
+                    <div class="code-window-footer">
+                        <span>●</span> YOUR FIRST STEP STARTS HERE
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- RESOURCES -->
+        <section class="academy-section resources-section" id="resources">
+
+            <div class="academy-section-heading">
+                <div>
+                    <span class="academy-section-label">EXPAND YOUR KNOWLEDGE</span>
+                    <h2>Learning Resources</h2>
+                    <p>
+                        Explore trusted platforms, documentation, tutorials, and educational communities.
+                    </p>
+                </div>
+
+                <span class="academy-section-number">02 / 03</span>
+            </div>
+
+            <div class="resource-grid">
+
+                <a class="resource-card" href="https://developer.mozilla.org/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-orange">MDN</div>
+                    <div class="resource-info">
+                        <span class="resource-type">DOCUMENTATION</span>
+                        <h3>MDN Web Docs</h3>
+                        <p>Technical guides and documentation for HTML, CSS, JavaScript, and web technologies.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://www.freecodecamp.org/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-green">FCC</div>
+                    <div class="resource-info">
+                        <span class="resource-type">INTERACTIVE LEARNING</span>
+                        <h3>freeCodeCamp</h3>
+                        <p>Free coding lessons, hands-on challenges, and project-based learning.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-red">CS50</div>
+                    <div class="resource-info">
+                        <span class="resource-type">UNIVERSITY COURSE</span>
+                        <h3>Harvard CS50</h3>
+                        <p>An introduction to computer science and programming concepts.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://docs.arduino.cc/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-teal">ARD</div>
+                    <div class="resource-info">
+                        <span class="resource-type">ROBOTICS & ELECTRONICS</span>
+                        <h3>Arduino Documentation</h3>
+                        <p>Learn about Arduino boards, programming, electronics, and projects.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://www.kaggle.com/learn" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-blue">K</div>
+                    <div class="resource-info">
+                        <span class="resource-type">DATA & AI</span>
+                        <h3>Kaggle Learn</h3>
+                        <p>Practical tutorials in Python, data visualization, and machine learning.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://www.netacad.com/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-cyan">CISCO</div>
+                    <div class="resource-info">
+                        <span class="resource-type">NETWORKING & SECURITY</span>
+                        <h3>Cisco Networking Academy</h3>
+                        <p>Explore learning materials in networking, cybersecurity, and IT.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://www.theodinproject.com/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-purple">TOP</div>
+                    <div class="resource-info">
+                        <span class="resource-type">WEB DEVELOPMENT</span>
+                        <h3>The Odin Project</h3>
+                        <p>A structured, project-based curriculum for learning web development.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://training-hub.raspberrypi.org/en/courses" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-pink">RP</div>
+                    <div class="resource-info">
+                        <span class="resource-type">COMPUTING & HARDWARE</span>
+                        <h3>Raspberry Pi Training</h3>
+                        <p>Explore computing, physical computing, electronics, and AI courses.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+                <a class="resource-card" href="https://roadmap.sh/" target="_blank" rel="noopener noreferrer">
+                    <div class="resource-icon resource-yellow">RM</div>
+                    <div class="resource-info">
+                        <span class="resource-type">CAREER ROADMAPS</span>
+                        <h3>roadmap.sh</h3>
+                        <p>Visual roadmaps for developers and technology learning paths.</p>
+                        <span class="resource-link">Visit Website ↗</span>
+                    </div>
+                </a>
+
+            </div>
+        </section>
+
+        <!-- LEARNING TIPS -->
+        <section class="academy-tips">
+
+            <div class="academy-tips-heading">
+                <span class="academy-section-label">LEARN SMARTER</span>
+                <h2>Tips for Your Learning Journey</h2>
+            </div>
+
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <span>01</span>
+                    <h3>Stay Consistent</h3>
+                    <p>Spend regular time learning and practicing new concepts.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>02</span>
+                    <h3>Build Projects</h3>
+                    <p>Apply what you learn by creating practical projects.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>03</span>
+                    <h3>Explore & Experiment</h3>
+                    <p>Try new tools, explore ideas, and learn from mistakes.</p>
+                </div>
+
+                <div class="tip-card">
+                    <span>04</span>
+                    <h3>Share Knowledge</h3>
+                    <p>Discuss ideas, collaborate, and learn with others.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="academy-cta">
+            <div>
+                <span class="academy-section-label">YOUR NEXT STEP</span>
+                <h2>Knowledge Builds the Future.</h2>
+                <p>Choose your path, start learning, and create something meaningful.</p>
+            </div>
+
+            <a href="projects.html" class="academy-primary-btn">
+                Explore Projects ↗
+            </a>
+        </section>
+
+    </main>
+
+    <footer class="academy-footer">
+        <div class="academy-footer-logo">NEXUS</div>
+        <p>Learn. Build. Innovate. Make an Impact.</p>
+        <span>© 2026 NEXUS University Club. Demo Project.</span>
+    </footer>
+
+    <script src="../js/auth.js?v=11"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/academy.js"></script>
+
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>

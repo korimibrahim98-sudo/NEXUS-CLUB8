@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#070b18">
+    <title>NEXUS | Club Quest</title>
+
+    <link rel="stylesheet" href="../css/style.css?v=13">
+    <link rel="stylesheet" href="../css/animations.css">
+    <link rel="stylesheet" href="../css/responsive.css?v=13">
+    <link rel="stylesheet" href="../css/quest-page.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Orbitron:wght@500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="quest-page">
+
+    <div class="quest-background">
+        <span class="quest-orb orb-one"></span>
+        <span class="quest-orb orb-two"></span>
+        <span class="quest-grid"></span>
+    </div>
+
+    <header class="quest-header">
+        <a href="../index.html" class="quest-logo">
+            <span class="logo-symbol">N</span>
+            <span>NEXUS</span>
+        </a>
+
+        <nav class="quest-nav">
+            <a href="../index.html">الرئيسية</a>
+            <a href="about.html">عن النادي</a>
+            <a href="departments.html">الأقسام</a>
+            <a href="events.html">الفعاليات</a>
+            <a href="projects.html">المشروعات</a>
+            <a href="members.html">الأعضاء</a>
+            <a href="quest.html" class="active">تحدي النادي</a>
+            <a href="gallery.html">معرض الصور</a>
+            <a href="academy.html">أكاديمية NEXUS</a>
+            <a href="blog.html">مدونة NEXUS</a>
+        </nav>
+
+        <a href="academy.html" class="quest-header-link">Explore Academy <span>↗</span></a>
+    </header>
+
+    <main class="quest-main">
+
+        <!-- INTRO SCREEN -->
+        <section class="quest-screen active" id="introScreen">
+
+            <div class="quest-hero">
+                <div class="quest-hero-content">
+                    <div class="quest-eyebrow">
+                        <span class="eyebrow-dot"></span>
+                        NEXUS INTERACTIVE CHALLENGE
+                    </div>
+
+                    <h1>
+                        TEST YOUR
+                        <span>TECH</span>
+                        KNOWLEDGE
+                    </h1>
+
+                    <p class="quest-hero-description">
+                        Challenge your mind, explore technology, and prove your skills.
+                        Are you ready to become a NEXUS champion?
+                    </p>
+
+                    <div class="quest-hero-buttons">
+                        <button class="quest-primary-btn" id="startQuestBtn">
+                            Start Your Quest <span>→</span>
+                        </button>
+                        <a href="#questInfo" class="quest-secondary-btn">How to Play</a>
+                    </div>
+
+                    <div class="quest-hero-stats">
+                        <div>
+                            <strong>20</strong>
+                            <span>Questions</span>
+                        </div>
+                        <div>
+                            <strong>03</strong>
+                            <span>Difficulty Levels</span>
+                        </div>
+                        <div>
+                            <strong>05</strong>
+                            <span>Tech Categories</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="quest-hero-visual">
+                    <div class="quest-ring ring-outer"></div>
+                    <div class="quest-ring ring-middle"></div>
+                    <div class="quest-ring ring-inner"></div>
+
+                    <div class="quest-core">
+                        <span class="core-icon">⌘</span>
+                        <span class="core-text">NEXUS</span>
+                        <span class="core-subtext">QUEST SYSTEM</span>
+                    </div>
+
+                    <div class="floating-tag tag-top">01 / THINK</div>
+                    <div class="floating-tag tag-right">02 / SOLVE</div>
+                    <div class="floating-tag tag-bottom">03 / WIN</div>
+                </div>
+            </div>
+
+            <section class="quest-info" id="questInfo">
+                <div class="quest-section-heading">
+                    <span>THE EXPERIENCE</span>
+                    <h2>How to Play</h2>
+                    <p>Every question is a new challenge. Every answer takes you one step further.</p>
+                </div>
+
+                <div class="quest-info-grid">
+                    <article class="quest-info-card">
+                        <div class="info-card-icon">01</div>
+                        <h3>Choose Your Level</h3>
+                        <p>Select Easy, Medium, or Hard and prepare for your challenge.</p>
+                    </article>
+
+                    <article class="quest-info-card">
+                        <div class="info-card-icon">02</div>
+                        <h3>Answer Questions</h3>
+                        <p>Answer 20 random technical questions before the timer runs out.</p>
+                    </article>
+
+                    <article class="quest-info-card">
+                        <div class="info-card-icon">03</div>
+                        <h3>Earn XP</h3>
+                        <p>Collect points, check your accuracy, and discover your final rank.</p>
+                    </article>
+                </div>
+            </section>
+
+            <section class="quest-categories">
+                <div class="quest-section-heading">
+                    <span>EXPLORE THE FIELDS</span>
+                    <h2>Quest Categories</h2>
+                </div>
+
+                <div class="category-grid">
+                    <div class="category-card">
+                        <span>〈/〉</span>
+                        <h3>Programming</h3>
+                        <p>HTML, CSS, JavaScript & Python</p>
+                    </div>
+
+                    <div class="category-card">
+                        <span>⚙</span>
+                        <h3>Robotics</h3>
+                        <p>Arduino, Sensors & Automation</p>
+                    </div>
+
+                    <div class="category-card">
+                        <span>◈</span>
+                        <h3>Artificial Intelligence</h3>
+                        <p>Machine Learning & Neural Networks</p>
+                    </div>
+
+                    <div class="category-card">
+                        <span>⌘</span>
+                        <h3>Computer Science</h3>
+                        <p>Networks, Databases & Security</p>
+                    </div>
+
+                    <div class="category-card">
+                        <span>∑</span>
+                        <h3>Logic & Problem Solving</h3>
+                        <p>Algorithms & Logical Thinking</p>
+                    </div>
+                </div>
+            </section>
+        </section>
+
+
+        <!-- LEVEL SELECTION SCREEN -->
+        <section class="quest-screen" id="levelScreen">
+
+            <div class="screen-heading">
+                <span class="quest-eyebrow">YOUR CHALLENGE STARTS HERE</span>
+                <h2>Choose Your <span>Difficulty</span></h2>
+                <p>Choose the level that matches your skills.</p>
+            </div>
+
+            <div class="level-grid">
+
+                <button class="level-card easy-level" data-level="easy">
+                    <span class="level-number">01</span>
+                    <span class="level-icon">✦</span>
+                    <h3>Easy</h3>
+                    <p>Start with the basics and warm up your mind.</p>
+                    <span class="level-label">BEGINNER</span>
+                    <span class="level-select">Select Level →</span>
+                </button>
+
+                <button class="level-card medium-level" data-level="medium">
+                    <span class="level-number">02</span>
+                    <span class="level-icon">⚡</span>
+                    <h3>Medium</h3>
+                    <p>Test your knowledge with more challenging questions.</p>
+                    <span class="level-label">INTERMEDIATE</span>
+                    <span class="level-select">Select Level →</span>
+                </button>
+
+                <button class="level-card hard-level" data-level="hard">
+                    <span class="level-number">03</span>
+                    <span class="level-icon">⬡</span>
+                    <h3>Hard</h3>
+                    <p>Only sharp minds can complete this challenge.</p>
+                    <span class="level-label">ADVANCED</span>
+                    <span class="level-select">Select Level →</span>
+                </button>
+
+            </div>
+
+            <button class="quest-back-btn" id="backToIntroBtn">← Back to Home</button>
+        </section>
+
+
+        <!-- QUIZ SCREEN -->
+        <section class="quest-screen" id="quizScreen">
+
+            <div class="quiz-topbar">
+                <div class="quiz-brand">
+                    <span class="quiz-brand-icon">N</span>
+                    <div>
+                        <strong>NEXUS QUEST</strong>
+                        <small id="quizLevelLabel">EASY CHALLENGE</small>
+                    </div>
+                </div>
+
+                <div class="quiz-progress-info">
+                    <span>QUESTION</span>
+                    <strong><span id="currentQuestionNumber">01</span> / 20</strong>
+                </div>
+
+                <div class="quiz-timer" id="quizTimer">
+                    <span>◷</span>
+                    <strong id="timerValue">30</strong>
+                    <small>SEC</small>
+                </div>
+            </div>
+
+            <div class="quiz-progress-track">
+                <div class="quiz-progress-fill" id="quizProgressFill"></div>
+            </div>
+
+            <div class="quiz-content">
+
+                <div class="quiz-question-meta">
+                    <span class="question-category" id="questionCategory">PROGRAMMING</span>
+                    <span class="question-difficulty" id="questionDifficulty">EASY</span>
+                </div>
+
+                <div class="question-area">
+                    <span class="question-index" id="questionIndex">QUESTION 01</span>
+                    <h2 id="questionText">Question goes here?</h2>
+                    <p id="questionHint">Choose the correct answer from the options below.</p>
+                </div>
+
+                <div class="answers-grid" id="answersGrid"></div>
+
+                <div class="answer-feedback" id="answerFeedback" aria-live="polite">
+                    <div class="feedback-icon" id="feedbackIcon">✓</div>
+                    <div>
+                        <strong id="feedbackTitle">Correct Answer!</strong>
+                        <p id="feedbackText">Great job!</p>
+                    </div>
+                </div>
+
+                <div class="quiz-bottom">
+                    <span class="quiz-points">XP: <strong id="liveXP">0</strong></span>
+                    <button class="quest-next-btn" id="nextQuestionBtn" disabled>
+                        Next Question <span>→</span>
+                    </button>
+                </div>
+            </div>
+
+            <div class="quiz-exit">
+                <button id="quitQuestBtn">Exit Quest</button>
+            </div>
+        </section>
+
+
+        <!-- RESULT SCREEN -->
+        <section class="quest-screen" id="resultScreen">
+
+            <div class="result-container">
+
+                <div class="result-top">
+                    <span class="quest-eyebrow">QUEST COMPLETED</span>
+                    <div class="result-medal" id="resultMedal">🏆</div>
+                    <h2 id="resultTitle">Amazing Work!</h2>
+                    <p id="resultMessage">You have completed your NEXUS challenge.</p>
+                </div>
+
+                <div class="result-score-card">
+                    <span>YOUR FINAL SCORE</span>
+                    <div class="result-score">
+                        <strong id="finalScore">0</strong>
+                        <small>/ 100</small>
+                    </div>
+                    <div class="result-rank" id="resultRank">NEXUS ROOKIE</div>
+                </div>
+
+                <div class="result-stats-grid">
+                    <div class="result-stat">
+                        <span class="result-stat-icon">✓</span>
+                        <strong id="correctCount">0</strong>
+                        <small>Correct Answers</small>
+                    </div>
+
+                    <div class="result-stat">
+                        <span class="result-stat-icon">✕</span>
+                        <strong id="wrongCount">0</strong>
+                        <small>Wrong Answers</small>
+                    </div>
+
+                    <div class="result-stat">
+                        <span class="result-stat-icon">◎</span>
+                        <strong id="accuracyValue">0%</strong>
+                        <small>Accuracy</small>
+                    </div>
+
+                    <div class="result-stat">
+                        <span class="result-stat-icon">⚡</span>
+                        <strong id="totalXP">0</strong>
+                        <small>Total XP</small>
+                    </div>
+                </div>
+
+                <div class="result-actions">
+                    <button class="quest-primary-btn" id="playAgainBtn">Play Again ↻</button>
+                    <button class="quest-secondary-btn" id="reviewAnswersBtn">Review Answers</button>
+                    <button class="quest-text-btn" id="returnHomeBtn">Return to Home</button>
+                </div>
+
+            </div>
+        </section>
+
+
+        <!-- REVIEW SCREEN -->
+        <section class="quest-screen" id="reviewScreen">
+
+            <div class="review-heading">
+                <span class="quest-eyebrow">LEARN FROM YOUR ANSWERS</span>
+                <h2>Answer <span>Review</span></h2>
+                <p>Check your answers and understand the correct solutions.</p>
+            </div>
+
+            <div class="review-list" id="reviewList"></div>
+
+            <div class="review-footer">
+                <button class="quest-primary-btn" id="reviewHomeBtn">Back to Results</button>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="quest-footer">
+        <div class="footer-logo">NEXUS</div>
+        <p>Learn. Build. Innovate. Make an Impact.</p>
+        <span>© 2026 NEXUS University Club. Demo Project.</span>
+    </footer>
+
+    <script src="../js/auth.js?v=11"></script>
+    <script src="../js/navigation.js"></script>
+    <script src="../js/quest.js"></script>
+
+
+    <div class="site-credit">Created by Eng. Youssef Abdelaziz</div>
+</body>
+</html>
